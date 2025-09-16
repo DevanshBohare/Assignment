@@ -1,0 +1,42 @@
+<nav class="navbar">
+  <div class="container">
+    <div class="logo">
+      <img src="/assets/logo.svg" alt="21CC Logo" style="height:40px;vertical-align:middle;">
+    </div>
+    
+    <div class="menu-toggle" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    
+    <ul class="nav-menu" [class.active]="isMenuOpen">
+      <li><a routerLink="/">Home</a></li>
+      <li class="dropdown">
+        <a>About Us</a>
+        <div class="dropdown-content">
+          <a routerLink="/blank">Who we are</a>
+          <a routerLink="/blank">Our Offering</a>
+          <a routerLink="/blank">Our approach</a>
+        </div>
+      </li>
+      <li><a routerLink="/blank">Webshop</a></li>
+      <li><a routerLink="/blank">Blog</a></li>
+      <li class="dropdown">
+        <a>Projects</a>
+        <div class="dropdown-content">
+          <a routerLink="/blank">CSR</a>
+          <a routerLink="/blank">Paorts</a>
+        </div>
+      </li>
+      <li><a routerLink="/blank">Events</a></li>
+      <li><a routerLink="/blank">Contact Us</a></li>
+    </ul>
+    
+    <div class="header-actions">
+      <a href="#" class="cart-icon"><i class="fas fa-shopping-cart"></i></a>
+      <a href="#" class="login-link">Log In</a>
+      <a routerLink="/signup" class="signup-btn">Sign Up</a>
+    </div>
+  </div>
+</nav>
